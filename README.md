@@ -63,7 +63,7 @@ The game uses Unreal's **Gameplay Ability System** for abilities, attributes, an
 
 ---
 
-## Module Layout (high level)
+## Module Layout
 
 - **AbilitySystem:** ASC, AttributeSet, execution calcs, MMCs, abilities (including projectile/passive), async tasks, data (CharacterClassInfo, LootTiers, etc.), debuff/passive Niagara components.
 - **Actor:** Projectiles, effect actors, fireball, magic circle, point collection, enemy spawn volumes/points.
