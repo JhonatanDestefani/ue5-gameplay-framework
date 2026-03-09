@@ -1,7 +1,17 @@
 # UE5-gameplay-framework
 
-Action-RPG game module for Unreal Engine 5, implemented in C++. This document describes the architecture and systems in technical terms.
+# UE5 Gameplay Framework
 
+A modular **C++ gameplay framework for Unreal Engine 5.5** focused on combat systems, the Gameplay Ability System (GAS), AI behavior, and UI architecture.
+
+This repository showcases a scalable gameplay architecture designed for action RPG style mechanics using Unreal Engine's Gameplay Ability System.
+
+The project demonstrates:
+- Modular GAS-based ability architecture
+- Custom damage execution and attribute systems
+- AI behavior tree integration
+- Gameplay/UI separation using widget controllers
+- Projectile, targeting, and combat systems
 ---
 
 ## Technology Stack
@@ -13,6 +23,8 @@ Action-RPG game module for Unreal Engine 5, implemented in C++. This document de
 ---
 
 ## Architecture Overview
+
+<img width="835" height="1950" alt="Ability-Flow" src="https://github.com/user-attachments/assets/4afc09f0-ca26-45b0-9515-fe7269a3d278" />
 
 ### Gameplay Ability System (GAS)
 
@@ -75,6 +87,20 @@ The game uses Unreal's **Gameplay Ability System** for abilities, attributes, an
 - **Input:** Input config and input component.
 - **AI:** Controller, behavior tree services.
 - **Checkpoint:** CheckPoint, MapEntrance.
+
+- ## Example Ability Flow
+
+Example flow when casting a spell:
+
+1. Player input is received by `AuraPlayerController`
+2. Input is routed to `AuraAbilitySystemComponent`
+3. Ability is activated via Gameplay Tags
+4. Target data is gathered (`TargetDataUnderMouse`)
+5. Cost and cooldown are applied
+6. Ability logic spawns projectiles or effects
+7. `ExecCalc_Damage` computes final damage
+8. `AuraAttributeSet` updates attributes
+9. UI updates through widget controllers
 
 ---
 
