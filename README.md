@@ -24,7 +24,7 @@ The project demonstrates:
 
 ## Ability System Execution Flow
 
-<img width="835" height="1950" alt="Ability-Flow" src="https://github.com/user-attachments/assets/4afc09f0-ca26-45b0-9515-fe7269a3d278" />
+<img width="800" height="800" alt="Ability-Flow" src="https://github.com/user-attachments/assets/4afc09f0-ca26-45b0-9515-fe7269a3d278" />
 
 ### Gameplay Ability System (GAS)
 
