@@ -1,5 +1,3 @@
-# UE5-gameplay-framework
-
 # UE5 Gameplay Framework
 
 A modular **C++ gameplay framework for Unreal Engine 5.5** focused on combat systems, the Gameplay Ability System (GAS), AI behavior, and UI architecture.
